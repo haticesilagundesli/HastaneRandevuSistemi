@@ -1,0 +1,28 @@
+<Solution>
+  <Project Path="../Hafta1_IlkProgram/Hafta1_IlkProgram.csproj" Id="e5f85a73-82a4-46a2-aabd-9e81494fd1b3" />
+  <Project Path="calisma_dersi/calisma_dersi.csproj" Id="dbc54407-d5e1-4cc3-a4a8-1ee6f0cef7b3" />
+  <Project Path="Class_ornegi/Class_ornegi.csproj" Id="93dbf792-f7dc-4f6c-8700-dd4511e71f9e" />
+  <Project Path="ConsoleApp1/ConsoleApp1.csproj" Id="7fe1416b-4693-4537-bcbd-024d046ca72b" />
+  <Project Path="ConsoleApp3/ConsoleApp3.csproj" Id="db65cd5e-2f25-4e12-b29d-239d88af6200" />
+  <Project Path="Datebasee/Datebasee.csproj" Id="98642384-6c8c-4da4-8bc2-45271c451251" />
+  <Project Path="diziler/diziler.csproj" Id="5752b410-097b-4082-8e44-99bd82ee7bae" />
+  <Project Path="Finas_Proje/Finas_Proje.csproj" Id="65d94e0c-7e54-452f-92de-c9df64d1f4d5" />
+  <Project Path="Hafta12_SekmeliHesapp/Hafta12_SekmeliHesapp.csproj" Id="3944c711-e45a-4c1e-a989-4715cb268363" />
+  <Project Path="Hafta12_YuklemeSimulasyonu/Hafta12_YuklemeSimulasyonu.csproj" Id="a18d3b69-319e-4097-a551-af0be76911e4" />
+  <Project Path="Hafta13_BaglantiTesti/Hafta13_BaglantiTesti.csproj" Id="7026162e-18af-4c2e-958f-b2687b263cdc" />
+  <Project Path="Hafta13_OgrenciCRUD/Hafta13_OgrenciCRUD.csproj" Id="4456ee99-cd69-46fb-90da-afef05abc0dc" />
+  <Project Path="Hafta13_OgrenciOku/Hafta13_OgrenciOku.csproj" Id="599f87e6-306e-4ca0-9051-03ca29e6f78b" />
+  <Project Path="Hafta14_IDisposable/Hafta14_IDisposable.csproj" Id="6fb25728-cb42-4b70-a3ac-b675a681f887" />
+  <Project Path="Hafta14_UsingBlogu/Hafta14_UsingBlogu.csproj" Id="3a0f2bed-8ddb-4f1f-8312-fe36a832deaf" />
+  <Project Path="hafta2_veriTipleri/hafta2_veriTipleri.csproj" Id="5313e71e-f2a1-485d-a4e9-18eae9bb231b" />
+  <Project Path="Hafta3_ExceptionTemelleri/Hafta3_ExceptionTemelleri.csproj" Id="5a84cb0b-0c23-499d-b4f6-b315f895f675" />
+  <Project Path="Hafta5_Metotlar/Hafta5_Metotlar.csproj" Id="1d650d0f-fba0-428e-93aa-63e83f9a1e8f" />
+  <Project Path="Hafta6_Siniflar/Hafta6_Siniflar.csproj" Id="7f434117-1d29-4870-92fb-5263bf98e03e" />
+  <Project Path="Hafta8_Kalitim/Hafta8_Kalitim.csproj" Id="d5972af3-30cd-4387-9622-3a0355d51778" />
+  <Project Path="Hafta8_StructEnumNamespace/Hafta8_StructEnumNamespace.csproj" Id="d9327481-f403-46f6-b96e-ea9d72bf275b" />
+  <Project Path="Hafta9_IsimsizMetotlar/Hafta9_IsimsizMetotlar.csproj" Id="7aabf3dc-35e0-406a-a45d-8745267f54e5" />
+  <Project Path="Hafta9_Olaylar/Hafta9_Olaylar.csproj" Id="357635af-471a-4c0a-9024-c0beed5a5c76" />
+  <Project Path="Hafta9_Temsilciler/Hafta9_Temsilciler.csproj" Id="13f40173-4fda-4760-ad61-6a42a6e4eb75" />
+  <Project Path="HastaKayitSistemi/HastaKayitSistemi.csproj" Id="b2d7ff6e-f2b5-4fe4-86c6-a323f74429f6" />
+  <Project Path="MatematikKutuphane/MatematikKutuphane.csproj" Id="f38938a6-c9e2-4712-970e-5cc3253e4fca" />
+</Solution>
